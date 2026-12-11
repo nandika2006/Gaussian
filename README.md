@@ -8,10 +8,13 @@ To write a program to find the solution of a matrix using Gaussian Elimination.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1. Import the NumPy library using import numpy as np.
+
+2. Get the coefficient matrix and constant values from the user and store them in a NumPy array.
+
+3. Apply Gaussian Elimination to convert the augmented matrix into an upper triangular matrix using elementary row operations.
+
+4. Use back substitution to find and display the solution of the given system of linear equations.
 
 ## Program:
 ```
